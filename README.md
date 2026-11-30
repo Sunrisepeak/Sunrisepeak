@@ -67,17 +67,17 @@
         </a>
     </td>
     <td align="center">
-        <a href="https://github.com/FrozenLemonTee">
-            <img src="https://avatars.githubusercontent.com/u/64787592?v=4" width="50;" alt="FrozenLemonTee"/>
-            <br />
-            <sub><b>FrozenLemonTee</b></sub>
-        </a>
-    </td>
-    <td align="center">
         <a href="https://github.com/FarnaHerry">
             <img src="https://avatars.githubusercontent.com/u/108510510?v=4" width="50;" alt="FarnaHerry"/>
             <br />
             <sub><b>FarnaHerry</b></sub>
+        </a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/FrozenLemonTee">
+            <img src="https://avatars.githubusercontent.com/u/64787592?v=4" width="50;" alt="FrozenLemonTee"/>
+            <br />
+            <sub><b>FrozenLemonTee</b></sub>
         </a>
     </td>
     <td align="center">
@@ -334,12 +334,21 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/Shinonome-Ryoko14">
+            <img src="https://avatars.githubusercontent.com/u/242201220?v=4" width="50;" alt="Shinonome-Ryoko14"/>
+            <br />
+            <sub><b>Shinonome-Ryoko14</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/topshihun">
             <img src="https://avatars.githubusercontent.com/u/89700178?v=4" width="50;" alt="topshihun"/>
             <br />
             <sub><b>topshihun</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/xv1rcn">
             <img src="https://avatars.githubusercontent.com/u/86313530?v=4" width="50;" alt="xv1rcn"/>
@@ -347,8 +356,6 @@
             <sub><b>xv1rcn</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/YandereChan2">
             <img src="https://avatars.githubusercontent.com/u/160600198?v=4" width="50;" alt="YandereChan2"/>
@@ -398,6 +405,8 @@
             <sub><b>Ankali-Aylina</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/ExquisiteCore">
             <img src="https://avatars.githubusercontent.com/u/59426890?v=4" width="50;" alt="ExquisiteCore"/>
@@ -405,20 +414,11 @@
             <sub><b>ExquisiteCore</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/jwaiting">
             <img src="https://avatars.githubusercontent.com/u/39482149?v=4" width="50;" alt="jwaiting"/>
             <br />
             <sub><b>jwaiting</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/sky-littlestar">
-            <img src="https://avatars.githubusercontent.com/u/59217691?v=4" width="50;" alt="sky-littlestar"/>
-            <br />
-            <sub><b>sky-littlestar</b></sub>
         </a>
     </td>
     <td></td>

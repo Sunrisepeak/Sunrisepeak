@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 52,
+  "count": 53,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,8 +14,15 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6524,
-      "recent_commits": 5212
+      "contributions": 6530,
+      "recent_commits": 5218
+    },
+    {
+      "name": "FarnaHerry",
+      "email": null,
+      "login": "FarnaHerry",
+      "contributions": 414,
+      "recent_commits": 414
     },
     {
       "name": "FrozenLemonTee",
@@ -25,18 +32,11 @@
       "recent_commits": 339
     },
     {
-      "name": "FarnaHerry",
-      "email": null,
-      "login": "FarnaHerry",
-      "contributions": 321,
-      "recent_commits": 321
-    },
-    {
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 59,
-      "recent_commits": 60
+      "contributions": 61,
+      "recent_commits": 61
     },
     {
       "name": "helantianshen",
@@ -273,6 +273,13 @@
       "name": "ralfsqual",
       "email": null,
       "login": "ralfsqual",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "Shinonome-Ryoko14",
+      "email": null,
+      "login": "Shinonome-Ryoko14",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -1601,7 +1608,7 @@
       ]
     },
     "mcpplibs/mcpp-index": {
-      "count": 14,
+      "count": 15,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1649,6 +1656,10 @@
         },
         {
           "name": "XxingGoD",
+          "email": null
+        },
+        {
+          "name": "Shinonome-Ryoko14",
           "email": null
         },
         {
