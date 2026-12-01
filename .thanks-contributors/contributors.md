@@ -96,6 +96,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/hiykhello">
+            <img src="https://avatars.githubusercontent.com/u/212835600?v=4" width="50;" alt="hiykhello"/>
+            <br />
+            <sub><b>hiykhello</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/mybna134">
             <img src="https://avatars.githubusercontent.com/u/109588458?v=4" width="50;" alt="mybna134"/>
             <br />
@@ -107,13 +114,6 @@
             <img src="https://avatars.githubusercontent.com/u/115794254?v=4" width="50;" alt="NopeCharon"/>
             <br />
             <sub><b>NopeCharon</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/hiykhello">
-            <img src="https://avatars.githubusercontent.com/u/212835600?v=4" width="50;" alt="hiykhello"/>
-            <br />
-            <sub><b>hiykhello</b></sub>
         </a>
     </td>
     <td align="center">
@@ -210,14 +210,21 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/Cra3z">
+            <img src="https://avatars.githubusercontent.com/u/103255096?v=4" width="50;" alt="Cra3z"/>
+            <br />
+            <sub><b>Cra3z</b></sub>
+        </a>
+    </td>
+</tr>
+<tr>
+    <td align="center">
         <a href="https://github.com/dannyward630">
             <img src="https://avatars.githubusercontent.com/u/71604164?v=4" width="50;" alt="dannyward630"/>
             <br />
             <sub><b>dannyward630</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/HalfAnElephant">
             <img src="https://avatars.githubusercontent.com/u/67222274?v=4" width="50;" alt="HalfAnElephant"/>
@@ -281,6 +288,8 @@
             <sub><b>Shinonome-Ryoko14</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/topshihun">
             <img src="https://avatars.githubusercontent.com/u/89700178?v=4" width="50;" alt="topshihun"/>
@@ -288,8 +297,6 @@
             <sub><b>topshihun</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/xv1rcn">
             <img src="https://avatars.githubusercontent.com/u/86313530?v=4" width="50;" alt="xv1rcn"/>
@@ -351,13 +358,6 @@
             <img src="https://avatars.githubusercontent.com/u/59426890?v=4" width="50;" alt="ExquisiteCore"/>
             <br />
             <sub><b>ExquisiteCore</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/jwaiting">
-            <img src="https://avatars.githubusercontent.com/u/39482149?v=4" width="50;" alt="jwaiting"/>
-            <br />
-            <sub><b>jwaiting</b></sub>
         </a>
     </td>
 </tr>
