@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 54,
+  "count": 55,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,15 +14,15 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6571,
-      "recent_commits": 5259
+      "contributions": 6583,
+      "recent_commits": 5271
     },
     {
       "name": "FarnaHerry",
       "email": null,
       "login": "FarnaHerry",
-      "contributions": 497,
-      "recent_commits": 497
+      "contributions": 551,
+      "recent_commits": 551
     },
     {
       "name": "FrozenLemonTee",
@@ -35,15 +35,15 @@
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 68,
-      "recent_commits": 68
+      "contributions": 70,
+      "recent_commits": 70
     },
     {
       "name": "helantianshen",
       "email": null,
       "login": "helantianshen",
-      "contributions": 47,
-      "recent_commits": 47
+      "contributions": 52,
+      "recent_commits": 52
     },
     {
       "name": "Sunrisepeak",
@@ -56,8 +56,8 @@
       "name": "yspbwx2010",
       "email": null,
       "login": "yspbwx2010",
-      "contributions": 15,
-      "recent_commits": 15
+      "contributions": 14,
+      "recent_commits": 14
     },
     {
       "name": "tz12323",
@@ -65,6 +65,13 @@
       "login": "tz12323",
       "contributions": 13,
       "recent_commits": 13
+    },
+    {
+      "name": "Shinonome-Ryoko14",
+      "email": null,
+      "login": "Shinonome-Ryoko14",
+      "contributions": 11,
+      "recent_commits": 11
     },
     {
       "name": "XxingGoD",
@@ -214,6 +221,13 @@
       "recent_commits": 1
     },
     {
+      "name": "Cloud_Yun",
+      "email": "1770669041@qq.com",
+      "login": null,
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
       "name": "Cra3z",
       "email": null,
       "login": "Cra3z",
@@ -280,13 +294,6 @@
       "name": "ralfsqual",
       "email": null,
       "login": "ralfsqual",
-      "contributions": 1,
-      "recent_commits": 1
-    },
-    {
-      "name": "Shinonome-Ryoko14",
-      "email": null,
-      "login": "Shinonome-Ryoko14",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -592,6 +599,15 @@
         }
       ]
     },
+    "Sunrisepeak/gitany": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
     "Sunrisepeak/gl-interface": {
       "count": 1,
       "contributors": [
@@ -638,10 +654,14 @@
       ]
     },
     "Sunrisepeak/mcpp-language-server": {
-      "count": 1,
+      "count": 2,
       "contributors": [
         {
           "name": "Sunrisepeak",
+          "email": null
+        },
+        {
+          "name": "helantianshen",
           "email": null
         }
       ]
@@ -773,15 +793,6 @@
       ]
     },
     "Sunrisepeak/videos": {
-      "count": 1,
-      "contributors": [
-        {
-          "name": "Sunrisepeak",
-          "email": null
-        }
-      ]
-    },
-    "Sunrisepeak/xgit": {
       "count": 1,
       "contributors": [
         {
@@ -1637,7 +1648,7 @@
       ]
     },
     "mcpplibs/mcpp-index": {
-      "count": 16,
+      "count": 17,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1656,11 +1667,11 @@
           "email": null
         },
         {
-          "name": "yizhinailong",
+          "name": "helantianshen",
           "email": null
         },
         {
-          "name": "yspbwx2010",
+          "name": "yizhinailong",
           "email": null
         },
         {
@@ -1668,7 +1679,7 @@
           "email": null
         },
         {
-          "name": "helantianshen",
+          "name": "yspbwx2010",
           "email": null
         },
         {
@@ -1688,11 +1699,15 @@
           "email": null
         },
         {
-          "name": "Cra3z",
+          "name": "Shinonome-Ryoko14",
           "email": null
         },
         {
-          "name": "Shinonome-Ryoko14",
+          "name": "Cloud_Yun",
+          "email": "1770669041@qq.com"
+        },
+        {
+          "name": "Cra3z",
           "email": null
         },
         {
@@ -1751,8 +1766,12 @@
       ]
     },
     "mcpplibs/nanobind-m": {
-      "count": 1,
+      "count": 2,
       "contributors": [
+        {
+          "name": "Shinonome-Ryoko14",
+          "email": null
+        },
         {
           "name": "Sunrisepeak",
           "email": null

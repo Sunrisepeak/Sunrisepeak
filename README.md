@@ -118,6 +118,13 @@
 </tr>
 <tr>
     <td align="center">
+        <a href="https://github.com/Shinonome-Ryoko14">
+            <img src="https://avatars.githubusercontent.com/u/242201220?v=4" width="50;" alt="Shinonome-Ryoko14"/>
+            <br />
+            <sub><b>Shinonome-Ryoko14</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/XxingGoD">
             <img src="https://avatars.githubusercontent.com/u/128922195?v=4" width="50;" alt="XxingGoD"/>
             <br />
@@ -166,6 +173,8 @@
             <sub><b>mybna134</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/NopeCharon">
             <img src="https://avatars.githubusercontent.com/u/115794254?v=4" width="50;" alt="NopeCharon"/>
@@ -173,8 +182,6 @@
             <sub><b>NopeCharon</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/lczllx">
             <img src="https://avatars.githubusercontent.com/u/202370393?v=4" width="50;" alt="lczllx"/>
@@ -224,6 +231,8 @@
             <sub><b>Creativecole</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/gzj-creator">
             <img src="https://avatars.githubusercontent.com/u/222539678?v=4" width="50;" alt="gzj-creator"/>
@@ -231,8 +240,6 @@
             <sub><b>gzj-creator</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/lihaoze123">
             <img src="https://avatars.githubusercontent.com/u/35329574?v=4" width="50;" alt="lihaoze123"/>
@@ -269,12 +276,21 @@
         </a>
     </td>
     <td align="center">
+        <a href="#">
+            <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50;" alt="Cloud_Yun"/>
+            <br />
+            <sub><b>Cloud_Yun</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/Cra3z">
             <img src="https://avatars.githubusercontent.com/u/103255096?v=4" width="50;" alt="Cra3z"/>
             <br />
             <sub><b>Cra3z</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/dannyward630">
             <img src="https://avatars.githubusercontent.com/u/71604164?v=4" width="50;" alt="dannyward630"/>
@@ -289,8 +305,6 @@
             <sub><b>HalfAnElephant</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/Hebown">
             <img src="https://avatars.githubusercontent.com/u/151939174?v=4" width="50;" alt="Hebown"/>
@@ -333,6 +347,8 @@
             <sub><b>Q1hangL</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/ralfsqual">
             <img src="https://avatars.githubusercontent.com/u/1629939?v=4" width="50;" alt="ralfsqual"/>
@@ -340,15 +356,6 @@
             <sub><b>ralfsqual</b></sub>
         </a>
     </td>
-    <td align="center">
-        <a href="https://github.com/Shinonome-Ryoko14">
-            <img src="https://avatars.githubusercontent.com/u/242201220?v=4" width="50;" alt="Shinonome-Ryoko14"/>
-            <br />
-            <sub><b>Shinonome-Ryoko14</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/topshihun">
             <img src="https://avatars.githubusercontent.com/u/89700178?v=4" width="50;" alt="topshihun"/>
@@ -398,6 +405,8 @@
             <sub><b>2412322029</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/521xueweihan">
             <img src="https://avatars.githubusercontent.com/u/8255800?v=4" width="50;" alt="521xueweihan"/>
@@ -405,20 +414,11 @@
             <sub><b>521xueweihan</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/Ankali-Aylina">
             <img src="https://avatars.githubusercontent.com/u/109135335?v=4" width="50;" alt="Ankali-Aylina"/>
             <br />
             <sub><b>Ankali-Aylina</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/ExquisiteCore">
-            <img src="https://avatars.githubusercontent.com/u/59426890?v=4" width="50;" alt="ExquisiteCore"/>
-            <br />
-            <sub><b>ExquisiteCore</b></sub>
         </a>
     </td>
     <td></td>
