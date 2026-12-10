@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 60,
+  "count": 68,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,15 +14,15 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6687,
-      "recent_commits": 5363
+      "contributions": 6694,
+      "recent_commits": 5365
     },
     {
       "name": "FarnaHerry",
       "email": null,
       "login": "FarnaHerry",
-      "contributions": 658,
-      "recent_commits": 658
+      "contributions": 677,
+      "recent_commits": 677
     },
     {
       "name": "FrozenLemonTee",
@@ -32,11 +32,18 @@
       "recent_commits": 339
     },
     {
+      "name": "togg53192-cmd",
+      "email": null,
+      "login": "togg53192-cmd",
+      "contributions": 163,
+      "recent_commits": 163
+    },
+    {
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 77,
-      "recent_commits": 77
+      "contributions": 82,
+      "recent_commits": 82
     },
     {
       "name": "helantianshen",
@@ -74,6 +81,13 @@
       "recent_commits": 13
     },
     {
+      "name": "raghavraut",
+      "email": null,
+      "login": "raghavraut",
+      "contributions": 10,
+      "recent_commits": 10
+    },
+    {
       "name": "XxingGoD",
       "email": null,
       "login": "XxingGoD",
@@ -84,6 +98,20 @@
       "name": "julixian",
       "email": null,
       "login": "julixian",
+      "contributions": 8,
+      "recent_commits": 8
+    },
+    {
+      "name": "reblox01",
+      "email": null,
+      "login": "reblox01",
+      "contributions": 8,
+      "recent_commits": 8
+    },
+    {
+      "name": "rfhwef",
+      "email": null,
+      "login": "rfhwef",
       "contributions": 8,
       "recent_commits": 8
     },
@@ -179,6 +207,13 @@
       "recent_commits": 2
     },
     {
+      "name": "DarkyHArry",
+      "email": null,
+      "login": "DarkyHArry",
+      "contributions": 2,
+      "recent_commits": 2
+    },
+    {
       "name": "gzj-creator",
       "email": null,
       "login": "gzj-creator",
@@ -189,6 +224,20 @@
       "name": "lihaoze123",
       "email": null,
       "login": "lihaoze123",
+      "contributions": 2,
+      "recent_commits": 2
+    },
+    {
+      "name": "metalim",
+      "email": null,
+      "login": "metalim",
+      "contributions": 2,
+      "recent_commits": 2
+    },
+    {
+      "name": "RealThanhNguyxn",
+      "email": null,
+      "login": "RealThanhNguyxn",
       "contributions": 2,
       "recent_commits": 2
     },
@@ -210,6 +259,13 @@
       "name": "13eholder",
       "email": null,
       "login": "13eholder",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "aichibazhang",
+      "email": null,
+      "login": "aichibazhang",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -666,6 +722,43 @@
       "contributors": [
         {
           "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
+    "Sunrisepeak/jailbreaks": {
+      "count": 8,
+      "contributors": [
+        {
+          "name": "togg53192-cmd",
+          "email": null
+        },
+        {
+          "name": "raghavraut",
+          "email": null
+        },
+        {
+          "name": "reblox01",
+          "email": null
+        },
+        {
+          "name": "rfhwef",
+          "email": null
+        },
+        {
+          "name": "metalim",
+          "email": null
+        },
+        {
+          "name": "RealThanhNguyxn",
+          "email": null
+        },
+        {
+          "name": "DarkyHArry",
+          "email": null
+        },
+        {
+          "name": "aichibazhang",
           "email": null
         }
       ]
@@ -2428,7 +2521,7 @@
       ]
     },
     "openxlings/xlings": {
-      "count": 6,
+      "count": 7,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -2444,6 +2537,10 @@
         },
         {
           "name": "mybna134",
+          "email": null
+        },
+        {
+          "name": "FarnaHerry",
           "email": null
         },
         {
