@@ -333,6 +333,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/simewei">
+            <img src="https://avatars.githubusercontent.com/u/332866945?v=4" width="50;" alt="simewei"/>
+            <br />
+            <sub><b>simewei</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/topshihun">
             <img src="https://avatars.githubusercontent.com/u/89700178?v=4" width="50;" alt="topshihun"/>
             <br />
@@ -351,13 +358,6 @@
             <img src="https://avatars.githubusercontent.com/u/86313530?v=4" width="50;" alt="xv1rcn"/>
             <br />
             <sub><b>xv1rcn</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/YandereChan2">
-            <img src="https://avatars.githubusercontent.com/u/160600198?v=4" width="50;" alt="YandereChan2"/>
-            <br />
-            <sub><b>YandereChan2</b></sub>
         </a>
     </td>
 </tr>

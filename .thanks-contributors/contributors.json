@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 61,
+  "count": 62,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,8 +14,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6847,
-      "recent_commits": 5516
+      "contributions": 6860,
+      "recent_commits": 5529
     },
     {
       "name": "FarnaHerry",
@@ -112,8 +112,8 @@
       "name": "Aimol-l",
       "email": null,
       "login": "Aimol-l",
-      "contributions": 5,
-      "recent_commits": 5
+      "contributions": 6,
+      "recent_commits": 6
     },
     {
       "name": "hiykhello",
@@ -329,6 +329,13 @@
       "name": "ralfsqual",
       "email": null,
       "login": "ralfsqual",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "simewei",
+      "email": null,
+      "login": "simewei",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -1097,7 +1104,7 @@
       ]
     },
     "mcpp-community/mcpp": {
-      "count": 14,
+      "count": 15,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1153,6 +1160,10 @@
         },
         {
           "name": "yizhinailong",
+          "email": null
+        },
+        {
+          "name": "Aimol-l",
           "email": null
         }
       ]
@@ -1849,7 +1860,7 @@
       ]
     },
     "mcpplibs/mwrap": {
-      "count": 3,
+      "count": 4,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1857,6 +1868,10 @@
         },
         {
           "name": "FarnaHerry",
+          "email": null
+        },
+        {
+          "name": "simewei",
           "email": null
         },
         {
