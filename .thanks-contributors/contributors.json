@@ -14,8 +14,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6879,
-      "recent_commits": 5547
+      "contributions": 6921,
+      "recent_commits": 5576
     },
     {
       "name": "FarnaHerry",
@@ -35,8 +35,8 @@
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 84,
-      "recent_commits": 84
+      "contributions": 87,
+      "recent_commits": 87
     },
     {
       "name": "helantianshen",
@@ -77,8 +77,8 @@
       "name": "simewei",
       "email": null,
       "login": "simewei",
-      "contributions": 10,
-      "recent_commits": 10
+      "contributions": 11,
+      "recent_commits": 11
     },
     {
       "name": "Sukanle",
@@ -119,8 +119,8 @@
       "name": "Aimol-l",
       "email": null,
       "login": "Aimol-l",
-      "contributions": 6,
-      "recent_commits": 6
+      "contributions": 7,
+      "recent_commits": 7
     },
     {
       "name": "hiykhello",
@@ -154,6 +154,13 @@
       "name": "lildengzi",
       "email": null,
       "login": "lildengzi",
+      "contributions": 4,
+      "recent_commits": 4
+    },
+    {
+      "name": "weiwei201906",
+      "email": null,
+      "login": "weiwei201906",
       "contributions": 4,
       "recent_commits": 4
     },
@@ -210,6 +217,13 @@
       "name": "temotee2103",
       "email": null,
       "login": "temotee2103",
+      "contributions": 2,
+      "recent_commits": 2
+    },
+    {
+      "name": "YangQi0408",
+      "email": null,
+      "login": "YangQi0408",
       "contributions": 2,
       "recent_commits": 2
     },
@@ -347,13 +361,6 @@
       "recent_commits": 1
     },
     {
-      "name": "weiwei201906",
-      "email": null,
-      "login": "weiwei201906",
-      "contributions": 1,
-      "recent_commits": 1
-    },
-    {
       "name": "xv1rcn",
       "email": null,
       "login": "xv1rcn",
@@ -364,13 +371,6 @@
       "name": "YandereChan2",
       "email": null,
       "login": "YandereChan2",
-      "contributions": 1,
-      "recent_commits": 1
-    },
-    {
-      "name": "YangQi0408",
-      "email": null,
-      "login": "YangQi0408",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -1082,8 +1082,13 @@
       ]
     },
     "mcpp-community/homebrew-mcpp": {
-      "count": 0,
-      "contributors": []
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
     },
     "mcpp-community/ibcs-us": {
       "count": 1,
@@ -1217,7 +1222,7 @@
       ]
     },
     "mcpp-community/mcpp-plugins": {
-      "count": 3,
+      "count": 4,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1229,6 +1234,10 @@
         },
         {
           "name": "julixian",
+          "email": null
+        },
+        {
+          "name": "Aimol-l",
           "email": null
         }
       ]
@@ -1303,8 +1312,12 @@
       ]
     },
     "mcpp-community/nix-mcpp": {
-      "count": 1,
+      "count": 2,
       "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        },
         {
           "name": "lihaoze123",
           "email": null
@@ -1741,11 +1754,11 @@
           "email": null
         },
         {
-          "name": "tz12323",
+          "name": "ZheFeng7110",
           "email": null
         },
         {
-          "name": "ZheFeng7110",
+          "name": "tz12323",
           "email": null
         },
         {
@@ -1769,15 +1782,11 @@
           "email": null
         },
         {
-          "name": "Shinonome-Ryoko14",
+          "name": "weiwei201906",
           "email": null
         },
         {
-          "name": "XxingGoD",
-          "email": null
-        },
-        {
-          "name": "julixian",
+          "name": "1115040131",
           "email": null
         },
         {
@@ -1785,7 +1794,19 @@
           "email": null
         },
         {
-          "name": "1115040131",
+          "name": "julixian",
+          "email": null
+        },
+        {
+          "name": "XxingGoD",
+          "email": null
+        },
+        {
+          "name": "simewei",
+          "email": null
+        },
+        {
+          "name": "Shinonome-Ryoko14",
           "email": null
         },
         {
@@ -1806,14 +1827,6 @@
         },
         {
           "name": "hiykhello",
-          "email": null
-        },
-        {
-          "name": "simewei",
-          "email": null
-        },
-        {
-          "name": "weiwei201906",
           "email": null
         }
       ]
@@ -2379,8 +2392,12 @@
         }
       ]
     },
+    "openxlings/setup-xlings": {
+      "count": 0,
+      "contributors": []
+    },
     "openxlings/xim-pkgindex": {
-      "count": 12,
+      "count": 13,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -2403,11 +2420,11 @@
           "email": null
         },
         {
-          "name": "hiykhello",
+          "name": "ZheFeng7110",
           "email": null
         },
         {
-          "name": "ZheFeng7110",
+          "name": "hiykhello",
           "email": null
         },
         {
@@ -2424,6 +2441,10 @@
         },
         {
           "name": "Sukanle",
+          "email": null
+        },
+        {
+          "name": "YangQi0408",
           "email": null
         },
         {
