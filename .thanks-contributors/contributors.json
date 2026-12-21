@@ -14,15 +14,15 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6921,
-      "recent_commits": 5576
+      "contributions": 6961,
+      "recent_commits": 5617
     },
     {
       "name": "FarnaHerry",
       "email": null,
       "login": "FarnaHerry",
-      "contributions": 688,
-      "recent_commits": 688
+      "contributions": 693,
+      "recent_commits": 693
     },
     {
       "name": "FrozenLemonTee",
@@ -123,9 +123,9 @@
       "recent_commits": 7
     },
     {
-      "name": "hiykhello",
+      "name": "aevrynn",
       "email": null,
-      "login": "hiykhello",
+      "login": "aevrynn",
       "contributions": 5,
       "recent_commits": 5
     },
@@ -144,6 +144,13 @@
       "recent_commits": 5
     },
     {
+      "name": "weiwei201906",
+      "email": null,
+      "login": "weiwei201906",
+      "contributions": 5,
+      "recent_commits": 5
+    },
+    {
       "name": "lczllx",
       "email": null,
       "login": "lczllx",
@@ -154,13 +161,6 @@
       "name": "lildengzi",
       "email": null,
       "login": "lildengzi",
-      "contributions": 4,
-      "recent_commits": 4
-    },
-    {
-      "name": "weiwei201906",
-      "email": null,
-      "login": "weiwei201906",
       "contributions": 4,
       "recent_commits": 4
     },
@@ -182,6 +182,13 @@
       "name": "xllmapi-official",
       "email": null,
       "login": "xllmapi-official",
+      "contributions": 3,
+      "recent_commits": 3
+    },
+    {
+      "name": "YangQi0408",
+      "email": null,
+      "login": "YangQi0408",
       "contributions": 3,
       "recent_commits": 3
     },
@@ -217,13 +224,6 @@
       "name": "temotee2103",
       "email": null,
       "login": "temotee2103",
-      "contributions": 2,
-      "recent_commits": 2
-    },
-    {
-      "name": "YangQi0408",
-      "email": null,
-      "login": "YangQi0408",
       "contributions": 2,
       "recent_commits": 2
     },
@@ -1774,7 +1774,7 @@
           "email": null
         },
         {
-          "name": "yspbwx2010",
+          "name": "weiwei201906",
           "email": null
         },
         {
@@ -1782,7 +1782,7 @@
           "email": null
         },
         {
-          "name": "weiwei201906",
+          "name": "yspbwx2010",
           "email": null
         },
         {
@@ -1826,7 +1826,7 @@
           "email": null
         },
         {
-          "name": "hiykhello",
+          "name": "aevrynn",
           "email": null
         }
       ]
@@ -2420,11 +2420,11 @@
           "email": null
         },
         {
-          "name": "ZheFeng7110",
+          "name": "aevrynn",
           "email": null
         },
         {
-          "name": "hiykhello",
+          "name": "ZheFeng7110",
           "email": null
         },
         {
@@ -2436,15 +2436,15 @@
           "email": null
         },
         {
+          "name": "YangQi0408",
+          "email": null
+        },
+        {
           "name": "Heptazero",
           "email": null
         },
         {
           "name": "Sukanle",
-          "email": null
-        },
-        {
-          "name": "YangQi0408",
           "email": null
         },
         {
