@@ -14,8 +14,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6961,
-      "recent_commits": 5617
+      "contributions": 6993,
+      "recent_commits": 5648
     },
     {
       "name": "FarnaHerry",
@@ -46,6 +46,13 @@
       "recent_commits": 56
     },
     {
+      "name": "simewei",
+      "email": null,
+      "login": "simewei",
+      "contributions": 18,
+      "recent_commits": 18
+    },
+    {
       "name": "Sunrisepeak",
       "email": "sunrisepeak@xlings.org",
       "login": null,
@@ -74,18 +81,11 @@
       "recent_commits": 13
     },
     {
-      "name": "simewei",
-      "email": null,
-      "login": "simewei",
-      "contributions": 11,
-      "recent_commits": 11
-    },
-    {
       "name": "Sukanle",
       "email": null,
       "login": "Sukanle",
-      "contributions": 10,
-      "recent_commits": 10
+      "contributions": 11,
+      "recent_commits": 11
     },
     {
       "name": "XxingGoD",
@@ -1657,6 +1657,15 @@
         }
       ]
     },
+    "mcpplibs/libmysqlclient": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
     "mcpplibs/libpng-m": {
       "count": 1,
       "contributors": [
@@ -1897,6 +1906,15 @@
         }
       ]
     },
+    "mcpplibs/mysql-connector-cpp": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
     "mcpplibs/nanobind-m": {
       "count": 2,
       "contributors": [
@@ -2072,6 +2090,15 @@
       ]
     },
     "mcpplibs/openkal-windows": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
+    "mcpplibs/openssl": {
       "count": 1,
       "contributors": [
         {
