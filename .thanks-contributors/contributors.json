@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 62,
+  "count": 63,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,8 +14,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 6993,
-      "recent_commits": 5648
+      "contributions": 7074,
+      "recent_commits": 5729
     },
     {
       "name": "FarnaHerry",
@@ -35,8 +35,8 @@
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 87,
-      "recent_commits": 87
+      "contributions": 94,
+      "recent_commits": 94
     },
     {
       "name": "helantianshen",
@@ -84,8 +84,8 @@
       "name": "Sukanle",
       "email": null,
       "login": "Sukanle",
-      "contributions": 11,
-      "recent_commits": 11
+      "contributions": 12,
+      "recent_commits": 12
     },
     {
       "name": "XxingGoD",
@@ -245,6 +245,13 @@
       "name": "alib8b8",
       "email": null,
       "login": "alib8b8",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "Blazock",
+      "email": null,
+      "login": "Blazock",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -1666,6 +1673,15 @@
         }
       ]
     },
+    "mcpplibs/libmysqlclient-m": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
     "mcpplibs/libpng-m": {
       "count": 1,
       "contributors": [
@@ -1752,7 +1768,7 @@
       ]
     },
     "mcpplibs/mcpp-index": {
-      "count": 21,
+      "count": 22,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1771,11 +1787,11 @@
           "email": null
         },
         {
-          "name": "helantianshen",
+          "name": "Sukanle",
           "email": null
         },
         {
-          "name": "Sukanle",
+          "name": "helantianshen",
           "email": null
         },
         {
@@ -1783,7 +1799,7 @@
           "email": null
         },
         {
-          "name": "weiwei201906",
+          "name": "yspbwx2010",
           "email": null
         },
         {
@@ -1791,23 +1807,11 @@
           "email": null
         },
         {
-          "name": "yspbwx2010",
+          "name": "weiwei201906",
           "email": null
         },
         {
-          "name": "1115040131",
-          "email": null
-        },
-        {
-          "name": "gzj-creator",
-          "email": null
-        },
-        {
-          "name": "julixian",
-          "email": null
-        },
-        {
-          "name": "XxingGoD",
+          "name": "Shinonome-Ryoko14",
           "email": null
         },
         {
@@ -1815,7 +1819,23 @@
           "email": null
         },
         {
-          "name": "Shinonome-Ryoko14",
+          "name": "XxingGoD",
+          "email": null
+        },
+        {
+          "name": "julixian",
+          "email": null
+        },
+        {
+          "name": "gzj-creator",
+          "email": null
+        },
+        {
+          "name": "1115040131",
+          "email": null
+        },
+        {
+          "name": "Blazock",
           "email": null
         },
         {
@@ -1915,6 +1935,15 @@
         }
       ]
     },
+    "mcpplibs/mysql-connector-cpp-m": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
     "mcpplibs/nanobind-m": {
       "count": 2,
       "contributors": [
@@ -1929,15 +1958,6 @@
       ]
     },
     "mcpplibs/onnxruntime-m": {
-      "count": 1,
-      "contributors": [
-        {
-          "name": "Sunrisepeak",
-          "email": null
-        }
-      ]
-    },
-    "mcpplibs/openarch": {
       "count": 1,
       "contributors": [
         {

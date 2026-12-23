@@ -247,6 +247,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/Blazock">
+            <img src="https://avatars.githubusercontent.com/u/97786067?v=4" width="50;" alt="Blazock"/>
+            <br />
+            <sub><b>Blazock</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="#">
             <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50;" alt="Cloud_Yun"/>
             <br />
@@ -281,6 +288,8 @@
             <sub><b>dreamyloong2005</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/HalfAnElephant">
             <img src="https://avatars.githubusercontent.com/u/67222274?v=4" width="50;" alt="HalfAnElephant"/>
@@ -288,8 +297,6 @@
             <sub><b>HalfAnElephant</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/Hebown">
             <img src="https://avatars.githubusercontent.com/u/151939174?v=4" width="50;" alt="Hebown"/>
@@ -351,13 +358,6 @@
             <img src="https://avatars.githubusercontent.com/u/1629939?v=4" width="50;" alt="ralfsqual"/>
             <br />
             <sub><b>ralfsqual</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/topshihun">
-            <img src="https://avatars.githubusercontent.com/u/89700178?v=4" width="50;" alt="topshihun"/>
-            <br />
-            <sub><b>topshihun</b></sub>
         </a>
     </td>
 </tr>
