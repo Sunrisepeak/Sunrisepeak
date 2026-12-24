@@ -255,6 +255,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/Blazock">
+            <img src="https://avatars.githubusercontent.com/u/97786067?v=4" width="50;" alt="Blazock"/>
+            <br />
+            <sub><b>Blazock</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/Creativecole">
             <img src="https://avatars.githubusercontent.com/u/15854370?v=4" width="50;" alt="Creativecole"/>
             <br />
@@ -282,6 +289,8 @@
             <sub><b>temotee2103</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/Mq-b">
             <img src="https://avatars.githubusercontent.com/u/97590219?v=4" width="50;" alt="Mq-b"/>
@@ -289,8 +298,6 @@
             <sub><b>Mq-b</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/13eholder">
             <img src="https://avatars.githubusercontent.com/u/109021191?v=4" width="50;" alt="13eholder"/>
@@ -303,13 +310,6 @@
             <img src="https://avatars.githubusercontent.com/u/115916856?v=4" width="50;" alt="alib8b8"/>
             <br />
             <sub><b>alib8b8</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/Blazock">
-            <img src="https://avatars.githubusercontent.com/u/97786067?v=4" width="50;" alt="Blazock"/>
-            <br />
-            <sub><b>Blazock</b></sub>
         </a>
     </td>
     <td align="center">
