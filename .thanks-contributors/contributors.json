@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 66,
+  "count": 67,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,8 +14,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 7117,
-      "recent_commits": 5766
+      "contributions": 7141,
+      "recent_commits": 5784
     },
     {
       "name": "FarnaHerry",
@@ -35,8 +35,8 @@
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 112,
-      "recent_commits": 112
+      "contributions": 115,
+      "recent_commits": 115
     },
     {
       "name": "helantianshen",
@@ -49,8 +49,8 @@
       "name": "simewei",
       "email": null,
       "login": "simewei",
-      "contributions": 19,
-      "recent_commits": 19
+      "contributions": 20,
+      "recent_commits": 20
     },
     {
       "name": "Sunrisepeak",
@@ -130,6 +130,13 @@
       "recent_commits": 5
     },
     {
+      "name": "liu-kaizhi",
+      "email": null,
+      "login": "liu-kaizhi",
+      "contributions": 5,
+      "recent_commits": 5
+    },
+    {
       "name": "mybna134",
       "email": null,
       "login": "mybna134",
@@ -149,6 +156,13 @@
       "login": "weiwei201906",
       "contributions": 5,
       "recent_commits": 5
+    },
+    {
+      "name": "FinalScave",
+      "email": null,
+      "login": "FinalScave",
+      "contributions": 4,
+      "recent_commits": 4
     },
     {
       "name": "lczllx",
@@ -207,16 +221,16 @@
       "recent_commits": 2
     },
     {
-      "name": "Creativecole",
+      "name": "ACG-j",
       "email": null,
-      "login": "Creativecole",
+      "login": "ACG-j",
       "contributions": 2,
       "recent_commits": 2
     },
     {
-      "name": "FinalScave",
+      "name": "Creativecole",
       "email": null,
-      "login": "FinalScave",
+      "login": "Creativecole",
       "contributions": 2,
       "recent_commits": 2
     },
@@ -252,13 +266,6 @@
       "name": "13eholder",
       "email": null,
       "login": "13eholder",
-      "contributions": 1,
-      "recent_commits": 1
-    },
-    {
-      "name": "ACG-j",
-      "email": null,
-      "login": "ACG-j",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -1146,7 +1153,7 @@
       ]
     },
     "mcpp-community/mcpp": {
-      "count": 15,
+      "count": 16,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1158,6 +1165,10 @@
         },
         {
           "name": "julixian",
+          "email": null
+        },
+        {
+          "name": "liu-kaizhi",
           "email": null
         },
         {
@@ -1865,6 +1876,10 @@
           "email": null
         },
         {
+          "name": "FinalScave",
+          "email": null
+        },
+        {
           "name": "Blazock",
           "email": null
         },
@@ -1874,10 +1889,6 @@
         },
         {
           "name": "Cra3z",
-          "email": null
-        },
-        {
-          "name": "FinalScave",
           "email": null
         },
         {
@@ -1951,11 +1962,11 @@
           "email": null
         },
         {
-          "name": "FarnaHerry",
+          "name": "ACG-j",
           "email": null
         },
         {
-          "name": "ACG-j",
+          "name": "FarnaHerry",
           "email": null
         },
         {
@@ -2517,15 +2528,15 @@
           "email": null
         },
         {
+          "name": "FinalScave",
+          "email": null
+        },
+        {
           "name": "2412322029",
           "email": null
         },
         {
           "name": "YangQi0408",
-          "email": null
-        },
-        {
-          "name": "FinalScave",
           "email": null
         },
         {
