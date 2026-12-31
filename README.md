@@ -160,12 +160,21 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/Blazock">
+            <img src="https://avatars.githubusercontent.com/u/97786067?v=4" width="50;" alt="Blazock"/>
+            <br />
+            <sub><b>Blazock</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/julixian">
             <img src="https://avatars.githubusercontent.com/u/69948116?v=4" width="50;" alt="julixian"/>
             <br />
             <sub><b>julixian</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/Ximiaw">
             <img src="https://avatars.githubusercontent.com/u/159742668?v=4" width="50;" alt="Ximiaw"/>
@@ -173,20 +182,18 @@
             <sub><b>Ximiaw</b></sub>
         </a>
     </td>
-</tr>
-<tr>
+    <td align="center">
+        <a href="https://github.com/ACG-j">
+            <img src="https://avatars.githubusercontent.com/u/62591246?v=4" width="50;" alt="ACG-j"/>
+            <br />
+            <sub><b>ACG-j</b></sub>
+        </a>
+    </td>
     <td align="center">
         <a href="https://github.com/Aimol-l">
             <img src="https://avatars.githubusercontent.com/u/56304358?v=4" width="50;" alt="Aimol-l"/>
             <br />
             <sub><b>Aimol-l</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/Blazock">
-            <img src="https://avatars.githubusercontent.com/u/97786067?v=4" width="50;" alt="Blazock"/>
-            <br />
-            <sub><b>Blazock</b></sub>
         </a>
     </td>
     <td align="center">
@@ -222,13 +229,6 @@
             <img src="https://avatars.githubusercontent.com/u/172950702?v=4" width="50;" alt="weiwei201906"/>
             <br />
             <sub><b>weiwei201906</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/ACG-j">
-            <img src="https://avatars.githubusercontent.com/u/62591246?v=4" width="50;" alt="ACG-j"/>
-            <br />
-            <sub><b>ACG-j</b></sub>
         </a>
     </td>
 </tr>
