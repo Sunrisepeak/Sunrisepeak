@@ -146,6 +146,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/ACG-j">
+            <img src="https://avatars.githubusercontent.com/u/62591246?v=4" width="50;" alt="ACG-j"/>
+            <br />
+            <sub><b>ACG-j</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/XxingGoD">
             <img src="https://avatars.githubusercontent.com/u/128922195?v=4" width="50;" alt="XxingGoD"/>
             <br />
@@ -166,6 +173,8 @@
             <sub><b>Blazock</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/julixian">
             <img src="https://avatars.githubusercontent.com/u/69948116?v=4" width="50;" alt="julixian"/>
@@ -173,20 +182,11 @@
             <sub><b>julixian</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/Ximiaw">
             <img src="https://avatars.githubusercontent.com/u/159742668?v=4" width="50;" alt="Ximiaw"/>
             <br />
             <sub><b>Ximiaw</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/ACG-j">
-            <img src="https://avatars.githubusercontent.com/u/62591246?v=4" width="50;" alt="ACG-j"/>
-            <br />
-            <sub><b>ACG-j</b></sub>
         </a>
     </td>
     <td align="center">
@@ -248,6 +248,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/YangQi0408">
+            <img src="https://avatars.githubusercontent.com/u/101800498?v=4" width="50;" alt="YangQi0408"/>
+            <br />
+            <sub><b>YangQi0408</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/MoYingJi">
             <img src="https://avatars.githubusercontent.com/u/64307394?v=4" width="50;" alt="MoYingJi"/>
             <br />
@@ -266,13 +273,6 @@
             <img src="https://avatars.githubusercontent.com/u/273522812?v=4" width="50;" alt="xllmapi-official"/>
             <br />
             <sub><b>xllmapi-official</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/YangQi0408">
-            <img src="https://avatars.githubusercontent.com/u/101800498?v=4" width="50;" alt="YangQi0408"/>
-            <br />
-            <sub><b>YangQi0408</b></sub>
         </a>
     </td>
     <td align="center">
@@ -341,14 +341,21 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/aurorae114514">
+            <img src="https://avatars.githubusercontent.com/u/108961190?v=4" width="50;" alt="aurorae114514"/>
+            <br />
+            <sub><b>aurorae114514</b></sub>
+        </a>
+    </td>
+</tr>
+<tr>
+    <td align="center">
         <a href="#">
             <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50;" alt="Cloud_Yun"/>
             <br />
             <sub><b>Cloud_Yun</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/Cra3z">
             <img src="https://avatars.githubusercontent.com/u/103255096?v=4" width="50;" alt="Cra3z"/>
@@ -398,6 +405,8 @@
             <sub><b>Heptazero</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/jepharaujo">
             <img src="https://avatars.githubusercontent.com/u/63349553?v=4" width="50;" alt="jepharaujo"/>
@@ -405,20 +414,11 @@
             <sub><b>jepharaujo</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/johanvx">
             <img src="https://avatars.githubusercontent.com/u/61529310?v=4" width="50;" alt="johanvx"/>
             <br />
             <sub><b>johanvx</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/Katze719">
-            <img src="https://avatars.githubusercontent.com/u/38188106?v=4" width="50;" alt="Katze719"/>
-            <br />
-            <sub><b>Katze719</b></sub>
         </a>
     </td>
     <td></td>

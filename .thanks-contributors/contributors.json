@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 68,
+  "count": 69,
   "display": {
     "sort_pinned": [
       "Sunrisepeak"
@@ -14,8 +14,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 7282,
-      "recent_commits": 5923
+      "contributions": 7314,
+      "recent_commits": 5955
     },
     {
       "name": "FarnaHerry",
@@ -42,8 +42,8 @@
       "name": "helantianshen",
       "email": null,
       "login": "helantianshen",
-      "contributions": 57,
-      "recent_commits": 57
+      "contributions": 58,
+      "recent_commits": 58
     },
     {
       "name": "simewei",
@@ -91,8 +91,15 @@
       "name": "FinalScave",
       "email": null,
       "login": "FinalScave",
-      "contributions": 12,
-      "recent_commits": 12
+      "contributions": 13,
+      "recent_commits": 13
+    },
+    {
+      "name": "ACG-j",
+      "email": null,
+      "login": "ACG-j",
+      "contributions": 9,
+      "recent_commits": 9
     },
     {
       "name": "XxingGoD",
@@ -128,13 +135,6 @@
       "login": "Ximiaw",
       "contributions": 8,
       "recent_commits": 8
-    },
-    {
-      "name": "ACG-j",
-      "email": null,
-      "login": "ACG-j",
-      "contributions": 7,
-      "recent_commits": 7
     },
     {
       "name": "Aimol-l",
@@ -193,6 +193,13 @@
       "recent_commits": 4
     },
     {
+      "name": "YangQi0408",
+      "email": null,
+      "login": "YangQi0408",
+      "contributions": 4,
+      "recent_commits": 4
+    },
+    {
       "name": "MoYingJi",
       "email": null,
       "login": "MoYingJi",
@@ -210,13 +217,6 @@
       "name": "xllmapi-official",
       "email": null,
       "login": "xllmapi-official",
-      "contributions": 3,
-      "recent_commits": 3
-    },
-    {
-      "name": "YangQi0408",
-      "email": null,
-      "login": "YangQi0408",
       "contributions": 3,
       "recent_commits": 3
     },
@@ -280,6 +280,13 @@
       "name": "alib8b8",
       "email": null,
       "login": "alib8b8",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "aurorae114514",
+      "email": null,
+      "login": "aurorae114514",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -2521,7 +2528,7 @@
       "contributors": []
     },
     "openxlings/xim-pkgindex": {
-      "count": 18,
+      "count": 19,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -2533,6 +2540,10 @@
         },
         {
           "name": "helantianshen",
+          "email": null
+        },
+        {
+          "name": "ACG-j",
           "email": null
         },
         {
@@ -2552,7 +2563,7 @@
           "email": null
         },
         {
-          "name": "ACG-j",
+          "name": "FinalScave",
           "email": null
         },
         {
@@ -2560,11 +2571,11 @@
           "email": null
         },
         {
-          "name": "FinalScave",
+          "name": "mybna134",
           "email": null
         },
         {
-          "name": "mybna134",
+          "name": "YangQi0408",
           "email": null
         },
         {
@@ -2576,15 +2587,15 @@
           "email": null
         },
         {
-          "name": "YangQi0408",
-          "email": null
-        },
-        {
           "name": "Heptazero",
           "email": null
         },
         {
           "name": "Sukanle",
+          "email": null
+        },
+        {
+          "name": "aurorae114514",
           "email": null
         },
         {
