@@ -125,6 +125,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/FinalScave">
+            <img src="https://avatars.githubusercontent.com/u/30896456?v=4" width="50;" alt="FinalScave"/>
+            <br />
+            <sub><b>FinalScave</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/hakanocturne">
             <img src="https://avatars.githubusercontent.com/u/120697095?v=4" width="50;" alt="hakanocturne"/>
             <br />
@@ -136,13 +143,6 @@
             <img src="https://avatars.githubusercontent.com/u/242201220?v=4" width="50;" alt="Shinonome-Ryoko14"/>
             <br />
             <sub><b>Shinonome-Ryoko14</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/FinalScave">
-            <img src="https://avatars.githubusercontent.com/u/30896456?v=4" width="50;" alt="FinalScave"/>
-            <br />
-            <sub><b>FinalScave</b></sub>
         </a>
     </td>
     <td align="center">
